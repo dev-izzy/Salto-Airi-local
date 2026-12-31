@@ -1,0 +1,181 @@
+﻿OK Salto.exe sem chave em perfil temporario
+OK Instalar e atualizar em pasta temporaria
+Modo de teste PrintWindow em janelas próprias. WGC não será testado.
+OK Lista de apps
+OK Apps locais adicionais
+OK Comandos
+OK Protecao
+OK Pausa real
+OK Parar em pausa
+OK Negociar TLS pelos padroes de rede do Windows
+OK Executavel distribuido aponta para .NET Framework 4.8
+OK Falha identificada sem expor resposta SecureChannelFailure
+OK Falha identificada sem expor resposta NameResolutionFailure
+OK Falha identificada sem expor resposta TrustFailure
+OK Falha identificada sem expor resposta Timeout
+OK Falha identificada sem expor resposta ProxyNameResolutionFailure
+OK Recusa de chave sem reproduzir corpo
+OK Cota distinta de permissao
+OK Consulta apenas metadados de Gemini
+OK Modelo localizado com simulador Gemini
+OK Detectar modelo diferente Gemini
+OK Offline impede consulta Gemini
+OK Sem chave impede consulta Gemini
+OK Consulta apenas metadados de OpenAI
+OK Modelo localizado com simulador OpenAI
+OK Detectar modelo diferente OpenAI
+OK Offline impede consulta OpenAI
+OK Sem chave impede consulta OpenAI
+OK Consulta apenas metadados de Ollama
+OK Modelo localizado com simulador Ollama
+OK Detectar modelo diferente Ollama
+OK Registrar tentativa e duracao mesmo sem resposta
+OK Propagar limite de chamadas
+OK Distinguir resposta HTTP de erro de transporte
+OK Entender dois aplicativos numa frase
+OK Sequencia local ordenada em executor de teste
+OK Recusar todos os passos antes de abrir
+OK Recusar programa fora da lista
+OK Impedir plano parcialmente online
+OK Preservar acentos e pontuacao
+OK Lista local em tres linhas
+OK Conteudo literal sem executar outras tarefas
+OK Recusa da nota nao grava arquivo
+OK Ensinar nao grava arquivo
+OK Conferir criaçao e releitura de TXT temporario
+OK Preservar primeira nota
+OK Encontrar botao pelo nome
+OK Encontrar campo pelo nome e preservar valor
+OK Apontar sem autorizar clique
+OK Acao sensivel recusada no modo local
+OK Recusar dois botoes com mesmo nome
+OK Recusar nome de controle parcial
+OK Voz gera proposta para revisao
+OK Pedido incompleto e parada nao geram acao
+OK Ignorar fala da propria IA
+OK Reunir transcricao em fragmentos
+OK Imagem desligada por padrao 0
+OK Imagem no formato do provedor 0
+OK Bloquear imagem em Conversar 0
+OK Imagem desligada por padrao 1
+OK Imagem no formato do provedor 1
+OK Bloquear imagem em Conversar 1
+OK Imagem desligada por padrao 2
+OK Imagem no formato do provedor 2
+OK Bloquear imagem em Conversar 2
+OK Recusar conversa
+OK Nenhuma consulta sem aprovacao
+OK Quatro trocas em memoria com uma autorizacao
+OK Contexto recente sem dados da janela
+OK Chat rejeita tentativa de acao do modelo
+OK Pedido de redacao usa IA sem ler a janela
+OK Distinguir pergunta sobre janela de um nome de botao
+OK Duas permissoes e cancelamento antes de criar o arquivo
+OK Salvar apenas a resposta do modelo de teste
+OK Importar ajustes anteriores
+OK Perfil 2.1 separado do original
+OK Novo chat limpa contexto
+OK Duas acoes locais reais e verificadas em formulario proprio
+OK Plano local sem captura ou IA mesmo com visao ativada
+OK JPEG de janela propria chega ao modelo visual simulado
+OK URL e corpo Gemini
+OK Gemini padrão e limite normal
+OK Gemini economia
+OK Gemini raciocinio economico
+OK Compatibilidade Gemini
+OK Gemini qualidade padrao
+OK JSON Gemini
+OK Cancelar Gemini
+OK URL e corpo OpenAI
+OK JSON OpenAI
+OK Cancelar OpenAI
+OK URL e corpo Ollama
+OK JSON Ollama
+OK Cancelar Ollama
+OK Bloquear acao desconhecida
+OK DPAPI
+OK Conflito ignorado
+OK Recusar sem mover
+OK Organizar
+OK Desfazer
+OK Preservar alterados
+OK Cancelar lote com diario parcial
+OK Restaurar lote parcial
+OK Simular HTTP 401
+OK Simular HTTP 403
+OK Simular HTTP 429
+OK Simular HTTP 0
+OK Simular HTTP 200
+OK Simular HTTP 500
+OK Quatro poses congeladas
+OK Destino de arraste
+OK Recusar colagem da area de transferencia
+OK Offline impede envio externo
+OK Orcamento inclui repeticoes
+OK Bloquear segredo explicito
+OK Ciclo alternado
+OK Preservar correcao
+OK Atalhos restritos
+OK Parada por transcricao
+OK Nivel PCM e volume simulado
+OK Enumerar audio WinMM
+OK Mensagens WS 0
+OK Mensagens WS 1
+OK Interromper por evento Gemini simulado
+OK Interromper por evento OpenAI simulado
+OK Somar tokens informados
+OK Buscar arquivo temporario
+OK Descartar quadro repetido
+OK Detectar mudanca
+OK Rota de OCR sem API
+OK Mudanca irrelevante nao confirma meta
+OK Novo rotulo esperado
+OK Distinguir efeito parcial
+OK Sem borda falsa em area lisa
+OK Delimitar controle desenhado ao redor do texto
+Primeira janela em foco antes do teste: True
+OK Recusar janela fora da lista
+OK Registrar Raw Input mouse e teclado
+OK Remover Raw Input
+OK Ignorar atividade no consentimento
+OK Atividade simulada pausa e invalida revisao
+OK Cancelar HTTP pendente ao assumir controle
+Pausa e cancelamento de transporte simulado: 28,96 ms
+OK Retomar depois da atividade
+OK Recusa cancela troca antes do foco
+Ativacao solicitada no dispatcher: True
+OK Troca real de foco, replanejamento, clique UIA e efeito verificado
+OK Desarmar monitor ao sair
+OK OCR no contexto de Assistir com IA simulada
+OK Bloquear duplicata e conclusao sem efeito
+OK Recusar janela autorizada renomeada
+WPF Show 688,12 ms
+OK Botao Ao vivo
+Repouso 2000 ms, CPU normalizada 3,00%, RAM 261,5 MiB
+Rendering 206 em 2495 ms, 82,6 fps, media 12,11 ms, pior 18,18 ms
+Delta gerenciado 100 Jobs apos GC: 24 bytes
+UI: 26 pulsos / 770 ms; cancelamento verificado em 15 ms.
+OK UI responsiva com HTTP pendente
+OK Movimento do ponteiro
+OK Renderizar painel
+OK Filtrar e selecionar janela propria no seletor WPF
+OK Alternar para conversa no painel
+OK Limpar a conversa no painel
+OK Voltar para Agir
+OK Pausar no painel
+OK Retomar no painel
+OK Parar no painel
+OK Reutilizar apos parada
+OK Corrigir durante contagem e reiniciar
+OK Ler controles da janela de teste via UI Automation
+OK Acionar controle real da janela de teste
+OK Recusar controle obsoleto
+OK Captura real JPEG da janela de teste
+PrintWindow + JPEG: 22 ms
+OK PrintWindow somente na janela de teste
+OK OCR local pt e geometria
+PrintWindow + JPEG e segunda captura OCR: 37 ms
+OK Troca para titulo protegido
+OK Recolher painel
+OK Restaurar painel
+167 testes passaram.

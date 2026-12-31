@@ -1,0 +1,127 @@
+﻿SALTO 2.1.1 BETA   /   AIRI                                      IzzyTech
+Assistente para Windows 10 e 11 de 64 bits com .NET Framework 4.8
+
+ATUALIZAÇÃO DE CONEXÃO
+
+Se a versão 2.1 mostrava “Sem resposta”, feche o aplicativo antigo e abra
+o Salto.exe desta pasta. As preferências da versão 2.1 serão mantidas.
+Use a engrenagem e clique em Testar conexão. O teste consulta o modelo
+com o provedor selecionado. Não envia histórico, tela, áudio nem pedido
+para gerar texto. Se o modelo for localizado, salve e, em Conversar,
+envie “Oi”. O teste não garante cota disponível para gerar respostas.
+
+Falha de DNS ou TLS indica dificuldade para estabelecer a conexão.
+HTTP 401 indica recusa da chave, 403 indica restrição de acesso,
+404 pede revisão do modelo e 429 indica um limite de uso.
+Se precisar de ajuda, envie só a mensagem de erro e o nome do provedor.
+Nunca compartilhe a chave.
+
+COMECE AQUI
+
+1. Extraia o ZIP. Feche a versão anterior do Salto e abra Salto.exe.
+   O programa é portátil e não exige instalação. O binário não é assinado.
+   A pasta Opcional inclui o instalador para a conta atual do Windows.
+2. Em Agir, digite o pedido abaixo e pressione Enter.
+
+   Lista de compras: arroz, feijão e leite
+
+   Confira a prévia. Se aprovar, a Airi cria um novo TXT e pede ao Windows
+   que o abra no Bloco de Notas. Os arquivos ficam em texto simples em
+   %LOCALAPPDATA%\IzzyTech\Salto\Notas. O botão de histórico mostra o caminho.
+3. Use o botão de três pontos para ver outros exemplos. O botão de iniciar,
+   com o campo vazio no modo Agir, mostra os controles do painel.
+4. Para testar sem criar nada, experimente “Que horas são?” ou “Demonstração”.
+
+CONTROLE
+
+Ctrl+Alt+Espaço     Trazer o painel para digitar
+Ctrl+Alt+X          Interromper a tarefa
+Ctrl+Alt+S          Mostrar ou recolher o painel
+Esc                 Interromper no painel ou cancelar o diálogo
+Botão central       Pausar e retomar
+Quadrado            Parar
+
+Se um atalho estiver ocupado, use os botões. Operações já enviadas ao
+Windows podem terminar após a parada. Parar não desfaz o que já ocorreu.
+
+PEDIDOS SEM CHAVE
+
+• Abra a calculadora e o Bloco de Notas
+• Abra o Bloco de Notas e escreva: Hoje vou estudar Python
+• Lista de tarefas: revisar HTML, praticar CSS e testar o site
+• Temporizador 2 minutos
+• Onde fica o botão Ajuda?
+• Clique em Realçar e depois digite no campo Apelido: Airi
+• Ler janela
+• Organizar pasta
+• Desfazer organização
+
+Os comandos locais usam regras em português. No exemplo com Realçar e
+Apelido, substitua os nomes pelos que aparecem na sua janela. É preciso
+um único controle acessível para cada nome. Só campos de edição vazios
+e compatíveis podem ser preenchidos. A sequência para se o resultado
+não puder ser confirmado. Não envie dados sensíveis.
+
+OS QUATRO MODOS
+
+Agir       Executa comandos locais. Para pedidos de IA sobre aplicativos,
+           você seleciona as janelas e aprova cada interação.
+Ensinar    Aponta controles para você executar os passos. Comandos locais
+           que alterariam arquivos ou abririam programas viram instruções.
+Assistir   Explica a janela selecionada sem enviar cliques ou digitação.
+Conversar  Responde sem ler a tela. Mantém até quatro trocas recentes na
+           memória da conversa. Novo chat apaga esse contexto no aplicativo.
+           Você também pode transformar a resposta em uma nota após revisão.
+
+CONECTAR A IA
+
+Na engrenagem, escolha Gemini ou OpenAI, confira o modelo e informe sua
+chave pessoal da API. Pode haver cobrança. Nunca digite a chave no pedido.
+Para usar Ollama, inicie o serviço em 127.0.0.1 na porta 11434 e selecione
+um modelo local instalado que responda em JSON. Nenhum modelo ou crédito
+de API acompanha este pacote. Offline bloqueia as APIs remotas do Salto.
+
+Experimente em Conversar “Explique uma API usando um exemplo de loja”.
+Depois, em Agir, tente “Crie um plano de estudos de Python para 7 dias”.
+A redação usa uma consulta sem ler janelas. Confira o resultado antes de
+salvar. Para ver uma janela, escolha Assistir e peça “Resuma esta janela”.
+Escolha a janela na lista e confira o nome do aplicativo antes de autorizar.
+
+VOZ E IMAGEM
+
+O microfone dita no campo do pedido. Confira e pressione Enter. Sem o
+reconhecedor pt-BR instalado, o aplicativo pode oferecer o ditado online
+do Windows. Nesse caso, encerre o microfone também no próprio Windows.
+
+Ao vivo usa a conexão de voz do provedor online configurado e autorização
+separada. Use fones. A janela é opcional. Para passar da fala ao texto,
+diga “Airi, tarefa, abrir a calculadora, fim do pedido”. Se a transcrição
+reconhecer a frase, o áudio termina e o pedido aparece para revisão.
+O modo selecionado continua valendo. Pressione Enter para enviar.
+“Airi, pare” depende da transcrição. Ctrl+Alt+X é a parada pelo teclado.
+
+Para tarefas de IA, o envio de imagem e o OCR são opcionais. Ambos vêm
+desativados em um perfil novo. Use um modelo com visão para enviar imagens.
+O modo econômico reduz a resolução e o consumo. Se a captura não estiver
+disponível, desative os dois recursos e use os controles acessíveis.
+
+DADOS E LIMITES
+
+Uma tarefa de janela autorizada pode compartilhar pedido, preferências,
+títulos, textos dos controles e etapas com o provedor. OCR acrescenta texto.
+Enviar imagem compartilha a área interna visível da janela sem ocultar
+dados. Feche telas com senhas ou informações privadas. Os filtros são
+parciais. O Salto não salva gravações nem capturas de tela de uso normal.
+Cada provedor tem suas próprias regras para os dados recebidos.
+
+A conta do Windows protege ajustes, chaves e histórico opcional no perfil
+%LOCALAPPDATA%\IzzyTech\Salto. A versão 2.1 lê os ajustes anteriores se
+houver e mantém as novas preferências em ajustes-21.dat. O histórico
+opcional de pedidos é separado da conversa. As notas TXT são arquivos
+comuns. Ao organizar pastas, confira todo o lote. Desfazer tenta restaurar
+apenas o último lote e ignora conflitos ou arquivos alterados.
+
+Até 4 janelas permitidas em Agir, 12 etapas por tarefa de IA e 5 ações
+por sequência de controles locais. Aplicativos com controles inacessíveis,
+telas protegidas ou mudanças inesperadas podem exigir ação manual.
+A beta não foi validada em todas as combinações de hardware e aplicativos.
